@@ -34,8 +34,9 @@ Data | Versão | Descrição | Autor(es)
    3.2. [Equipe de avaliação e suporte](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#ferramentas-do-projeto)
 
 4. [Ferramentas do Projeto](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#ferramentas-do-projeto)
+5. [Cronograma](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#cronograma)
 
-5. [Referências](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#refer%C3%AAncias)
+6. [Referências](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#refer%C3%AAncias)
 
 
 ## Introdução
