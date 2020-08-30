@@ -58,9 +58,9 @@ Data | Versão | Descrição | Autor(es)
 
 ### Oportunidade de Negócios
 
-<p align="justify">Os jogos educacionais vem se tornando cada vez mais populares. Segundo SAVI e ULBRICHT, 2008, as salas de aula tradicionais estão se tornando monótonas em relação às diversas mídias e o dinamismo da internet que os alunos estão acostumados. Unir as práticas educacionais aos recursos multimídia em jogos educacionais, se bem projetos, podem ser uma experiência lúdica e enriquecedora.</p>
+<p align="justify">Os jogos educacionais vem se tornando cada vez mais populares. Segundo SAVI e ULBRICHT, 2008, as salas de aula tradicionais estão se tornando monótonas em relação às diversas mídias e o dinamismo da internet que os alunos estão acostumados. Unir as práticas educacionais aos recursos multimídia em jogos educacionais, se bem projetados, podem ser uma experiência lúdica e enriquecedora.</p>
 
-<p align="justify">Existem diversos jogos no mercado que ensinam a respeito de diversos temas, entretanto há uma escassez de jogos que auxiliem na aprendizagem teórica de Interação Humano Computador, em específico o tema Prototipação.</p>
+<p align="justify">Existem diversos jogos educacionais no mercado que ensinam a respeito de diversos temas, entretanto há uma escassez de jogos que auxiliem na aprendizagem teórica de Interação Humano Computador, em específico o tema Prototipação.</p>
 
 <p align="justify">Nosso projeto visa solucionar o problema da falta de jogos educacionais que ensinem a respeito da teoria de prototipação.</p>
 
