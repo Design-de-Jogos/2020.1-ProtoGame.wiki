@@ -7,6 +7,36 @@ Data | Versão | Descrição | Autor(es)
 29/08/2020 | 0.3 | Oportunidade de negócios | Iolane
 29/08/2020 | 0.4 | Ferramentas | Stéfane
 
+## Índice
+
+1. [Introdução](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#introdu%C3%A7%C3%A3o)
+
+   1.1. [Propósito](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#prop%C3%B3sito)
+
+   1.2. [Escopo](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#escopo)
+
+   1.3.  [Tema do Jogo](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#tema-do-jogo)
+
+   1.4. [Definições, acrônimos e abreviações](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)
+
+   1.5. [Visão geral](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#vis%C3%A3o-geral)
+
+2. [Posição](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#posi%C3%A7%C3%A3)
+
+   2.1. [Oportunidade de Negócios](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#oportunidade-de-neg%C3%B3cios)
+
+   2.2. [Instrução do problema](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#instru%C3%A7%C3%A3o-do-problema)
+
+3. [Descrições das Partes Interessadas e Usuários](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#descri%C3%A7%C3%B5es-das-partes-interessadas-e-usu%C3%A1rios)
+
+   3.1. [Equipe](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#equipe)
+
+   3.2. [Equipe de avaliação e suporte](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#ferramentas-do-projeto)
+
+4. [Ferramentas do Projeto](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#ferramentas-do-projeto)
+
+5. [Referências](https://github.com/Design-de-Jogos/2020.1-Prototyping/wiki/Vis%C3%A3o#refer%C3%AAncias)
+
 
 ## Introdução
 
