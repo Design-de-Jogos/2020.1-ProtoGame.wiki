@@ -62,3 +62,6 @@ André Barros | Professor da disciplina. | Orientar a equipe durante o desenvolv
 
 ## Ferramentas do Projeto
 
+## Referências
+
+SAVI, Rafael; ULBRICHT, Vania Ribas. **Jogos digitais educacionais: benefícios e desafios.** RENOTE-Revista Novas Tecnologias na Educação, v. 6, n. 1, 2008. Disponível em: [https://www.seer.ufrgs.br/renote/article/viewFile/14405/8310](https://www.seer.ufrgs.br/renote/article/viewFile/14405/8310)
