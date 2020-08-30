@@ -41,3 +41,24 @@ Data | Versão | Descrição | Autor(es)
 <tr> <td>Cujo impacto é</td> <td> a dificuldade de fixar o conteúdo ministrado em sala </td> </tr>
 <tr> <td> Uma boa solução seria</td> <td> um jogo interativo de perguntas e respostas.</td> </tr>
 </table>
+
+### Descrições das Partes Interessadas e Usuários
+#### Equipe
+
+ Nome | Matrícula | Responsabilidade | GitHub
+------- | ---------|----------------- | -------
+Gabriela |    |Planejar e executar o Projeto de Interface do software. |   
+Guilherme || Planejar e executar o Projeto de Interface do software. |
+Iolane Andrade | 13/0028355 | Planejar e executar o Projeto de Interface do software. | [@IolaneAndrade](https://github.com/IolaneAndrade)
+Julio | | Planejar e executar o Projeto de Interface do software. | 
+Stéfane Souza | 15/0148623 | Planejar e executar o Projeto de Interface do software. | [@stefanesouza](https://github.com/stefanesouza)
+
+
+#### Equipe de avaliação e suporte
+
+Nome | Descrição | Responsabilidade
+----- | ------ | -------
+André Barros | Professor da disciplina. | Orientar a equipe durante o desenvolvimento do projeto.
+
+## Ferramentas do Projeto
+
